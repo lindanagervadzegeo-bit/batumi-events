@@ -8,6 +8,22 @@
     "url": "https://www.infobatumi.ge/events/arkani-marioshi-brundeba/"
   },
   {
+    "title": "ახალი წელი ბათუმის ცირკში",
+    "cat": "კონცერტი",
+    "venue": "ბათუმის ცირკი",
+    "date": "",
+    "dateLabel": "19 დეკემბრიდან - 17 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/new-year-cirkus-batumi/"
+  },
+  {
+    "title": "თოვლის დედოფალი",
+    "cat": "თეატრი",
+    "venue": "დრამატული თეატრი",
+    "date": "2026-01-16",
+    "dateLabel": "16 იანვარი",
+    "url": "https://www.infobatumi.ge/events/tovlis-dedofali-2027/"
+  },
+  {
     "title": "შავი ზღვის ჯაზ ფესტივალი 2026",
     "cat": "ფესტივალი",
     "venue": "Tennis Courts Batumi",
@@ -54,5 +70,13 @@
     "date": "2026-12-18",
     "dateLabel": "18 დეკემბერი",
     "url": "https://www.infobatumi.ge/events/vitali-imerelis-solo-koncerti/"
+  },
+  {
+    "title": "New Year's Eve Party | December 31 | Senate Restaurant & Lounge",
+    "cat": "კონცერტი",
+    "venue": "სენატი",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/new-years-eve-party-december-31-senate-restaurant-lounge/"
   }
 ]
