@@ -8,12 +8,52 @@
     "url": "https://www.infobatumi.ge/events/arkani-marioshi-brundeba/"
   },
   {
+    "title": "ცოცხალი მუსიკის საღამოები რესტორან \"უმამიში\"",
+    "cat": "კონცერტი",
+    "venue": "სასტუმრო \"რედისონ ბლუ\"",
+    "date": "",
+    "dateLabel": "4 დეკემბრიდან - 26 დეკემბრამდე",
+    "url": "https://www.infobatumi.ge/events/cocxali-musikis-sagamoebi-restoran-umamishi/"
+  },
+  {
+    "title": "კატო და შობის ვარსკვლავი",
+    "cat": "თეატრი",
+    "venue": "თოჯინების თეატრი",
+    "date": "",
+    "dateLabel": "11 დეკემბრიდან - 27 დეკემბრამდე",
+    "url": "https://www.infobatumi.ge/events/kato-da-shobis-varskvlavi/"
+  },
+  {
+    "title": "მერი პოპინსი ბრუნდება!",
+    "cat": "თეატრი",
+    "venue": "ბათუმის მარიონეტების თეატრი",
+    "date": "",
+    "dateLabel": "12 დეკემბრიდან - 27 დეკემბრამდე",
+    "url": "https://www.infobatumi.ge/events/meri-popinsi-brundeba/"
+  },
+  {
     "title": "ახალი წელი ბათუმის ცირკში",
     "cat": "კონცერტი",
     "venue": "ბათუმის ცირკი",
     "date": "",
     "dateLabel": "19 დეკემბრიდან - 17 იანვრამდე",
     "url": "https://www.infobatumi.ge/events/new-year-cirkus-batumi/"
+  },
+  {
+    "title": "Afterparty Le Méridien Batumi-ში",
+    "cat": "კონცერტი",
+    "venue": "ლე მერიდიენ ბათუმი",
+    "date": "",
+    "dateLabel": "31 დეკემბრიდან - 1 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/afterparty-le-meridien-batumi-shi-latitude-bar-31-dekemberi/"
+  },
+  {
+    "title": "შეხვდით 2027 წელს 360 Sky Bar - ში",
+    "cat": "კონცერტი",
+    "venue": "სქაი ბარი ნეფელე",
+    "date": "",
+    "dateLabel": "27 წელს",
+    "url": "https://www.infobatumi.ge/events/shexvdit-2027-wels-360-sky-bar-shi/"
   },
   {
     "title": "თოვლის დედოფალი",
@@ -62,6 +102,78 @@
     "date": "2026-08-09",
     "dateLabel": "9 აგვისტო",
     "url": "https://batumievents.com/Event/1266/"
+  },
+  {
+    "title": "საშობაო კინოს საღამო ბათუმის ამერიკულ კუთხეში",
+    "cat": "კონცერტი",
+    "venue": "ბათუმის ამერიკული კუთხე",
+    "date": "2026-12-20",
+    "dateLabel": "20 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/sashobao-kinos-sagamo-batumis-amerikul-kutxeshi/"
+  },
+  {
+    "title": "\"ა\" -ს დღიურები 16+",
+    "cat": "კონცერტი",
+    "venue": "მცირე სცენა",
+    "date": "2026-12-20",
+    "dateLabel": "20 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/a-s-dgiurebi-16/"
+  },
+  {
+    "title": "საახალწლო კონცერტი - ხელვაჩაურის მუნიციპალიტეტი",
+    "cat": "კონცერტი",
+    "venue": "ხელვაჩაურის მუნიციპალიტეტი",
+    "date": "2026-12-21",
+    "dateLabel": "21 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/saaxalwlo-koncerti-xelvachauris-municipaliteti/"
+  },
+  {
+    "title": "რევაზ ლაღიძის ოპერა „ლელა\"",
+    "cat": "კონცერტი",
+    "venue": "დეკ",
+    "date": "2026-12-24",
+    "dateLabel": "24 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/revaz-lagidzis-opera-lela/"
+  },
+  {
+    "title": "ახალი წელი ბრასერი 1900-ში​​​​​​​",
+    "cat": "კონცერტი",
+    "venue": "ბრასერი 1900",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/axali-weli-braseri-1900-shi/"
+  },
+  {
+    "title": "ახალი წლის გალა ვახშამი 2027",
+    "cat": "კონცერტი",
+    "venue": "ატლანტისი",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/axali-wlis-gala-vaxshami-2027/"
+  },
+  {
+    "title": "ახალი წელი რესტორან JAPAN 33-ში",
+    "cat": "კონცერტი",
+    "venue": "Panorama Restaurant",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/new-year-japan-33/"
+  },
+  {
+    "title": "შეხვდი ახალ წელს რესტორან ,,ეპოქაში\"",
+    "cat": "კონცერტი",
+    "venue": "რესტორანი ეპოქა",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/shexvdi-axal-wels-restoran-epoqashi/"
+  },
+  {
+    "title": "ყველაზე ქართული ახალი წელი ბათუმის გულში",
+    "cat": "კონცერტი",
+    "venue": "რეტრო ჩაის სახლი",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/yvelaze-qartuli-axali-weli-batumis-gulshi/"
   },
   {
     "title": "New Year's Eve Party | December 31 | Senate Restaurant & Lounge",
