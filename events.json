@@ -48,6 +48,14 @@
     "url": "https://www.infobatumi.ge/events/shexvdit-axal-2027-wels-lumi-shi/"
   },
   {
+    "title": "შეხვდით 2027 წელს გრილ პოინტში",
+    "cat": "კონცერტი",
+    "venue": "გრილ პოინტი",
+    "date": "",
+    "dateLabel": "27 წელს",
+    "url": "https://www.infobatumi.ge/events/shexvdit-2027-wels-gril-pointshi/"
+  },
+  {
     "title": "შეხვდით ახალ 2027 წელს Le Méridien Batumi-ში",
     "cat": "კონცერტი",
     "venue": "Le Méridien Batumi",
@@ -224,14 +232,6 @@
     "url": "https://www.infobatumi.ge/events/meri-popinsi-brundeba/"
   },
   {
-    "title": "საახალწლო კონცერტი - ხელვაჩაურის მუნიციპალიტეტი",
-    "cat": "კონცერტი",
-    "venue": "ხელვაჩაურის მუნიციპალიტეტი",
-    "date": "2026-12-21",
-    "dateLabel": "21 დეკემბერი",
-    "url": "https://www.infobatumi.ge/events/saaxalwlo-koncerti-xelvachauris-municipaliteti/"
-  },
-  {
     "title": "რევაზ ლაღიძის ოპერა „ლელა\"",
     "cat": "კონცერტი",
     "venue": "დეკ",
@@ -318,6 +318,14 @@
     "date": "2026-12-31",
     "dateLabel": "31 დეკემბერი",
     "url": "https://www.infobatumi.ge/events/new-year-japan-33/"
+  },
+  {
+    "title": "შეხვდით ახალ წელს რივერსაიდში",
+    "cat": "კონცერტი",
+    "venue": "რივერსაიდი",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/shexvdit-axal-wels-riversaidshi/"
   },
   {
     "title": "საახალწლო ღამე Nephele Sky Bar-ში",
