@@ -24,22 +24,6 @@
     "url": "https://www.infobatumi.ge/events/new-year-cirkus-batumi/"
   },
   {
-    "title": "ბათუმის მთავარი ნაძვის ხის საზეიმო ანთება",
-    "cat": "კონცერტი",
-    "venue": "ევროპის მოედანი",
-    "date": "2026-12-25",
-    "dateLabel": "25 დეკემბერი",
-    "url": "https://www.infobatumi.ge/events/batumis-mtavari-nadzvis-xis-sazeino-anteba-2027/"
-  },
-  {
-    "title": "ARKANI მარიოში ბრუნდება!",
-    "cat": "კლუბი",
-    "venue": "Karaoke Club Mario",
-    "date": "2026-12-25",
-    "dateLabel": "25 დეკემბერი",
-    "url": "https://www.infobatumi.ge/events/arkani-marioshi-brundeba/"
-  },
-  {
     "title": "ვახშამი რენატ დავლეტგილდეევთან",
     "cat": "კონცერტი",
     "venue": "KULTURA",
@@ -118,6 +102,22 @@
     "date": "2026-12-31",
     "dateLabel": "31 დეკემბერი",
     "url": "https://www.infobatumi.ge/events/new-year-japan-33/"
+  },
+  {
+    "title": "ახალი წლის ღამე Grand Grill-ში",
+    "cat": "კონცერტი",
+    "venue": "Grand Grill",
+    "date": "2026-12-31",
+    "dateLabel": "31 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/new-year-grand-gril-2027/"
+  },
+  {
+    "title": "ახალი წელი „ბათუმის სახლში“",
+    "cat": "კონცერტი",
+    "venue": "ბათუმის სახლში",
+    "date": "",
+    "dateLabel": "31 დეკემბრიდან - 13 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/axali-weli-batumis-saxlshi/"
   },
   {
     "title": "შეხვდით ახალ წელს რივერსაიდში",
@@ -248,12 +248,28 @@
     "url": "https://www.infobatumi.ge/events/mamaflex-salio-new-year-s-at-rooms-batumi/"
   },
   {
+    "title": "ბედობა ლე მერიდიენ ბათუმში",
+    "cat": "კონცერტი",
+    "venue": "Le Méridien",
+    "date": "2026-01-02",
+    "dateLabel": "2 იანვარი",
+    "url": "https://www.infobatumi.ge/events/bedoba-le-meridien-batumshi/"
+  },
+  {
     "title": "თამარ გვერდწითელის სოლო კონცერტი ბენდთან ერთად",
     "cat": "კონცერტი",
     "venue": "ბათუმის სახელმწიფო მუსიკალური ცენტრი",
     "date": "2026-01-06",
     "dateLabel": "6 იანვარი",
     "url": "https://www.infobatumi.ge/events/tamar-gverdwitelis-solo-koncerti-bendtan-ertad/"
+  },
+  {
+    "title": "შობის განსაკუთრებული საღამო რეტროში!",
+    "cat": "კონცერტი",
+    "venue": "რეტრო ჩაის სახლი",
+    "date": "2026-01-07",
+    "dateLabel": "7 იანვარი",
+    "url": "https://www.infobatumi.ge/events/shobis-gansakutrebuli-sagamo-retroshi/"
   },
   {
     "title": "MARICA & OWENVIKI AT MARIO - by MM Event Club",
