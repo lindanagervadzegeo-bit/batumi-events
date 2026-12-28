@@ -1,27 +1,11 @@
 [
   {
-    "title": "კატო და შობის ვარსკვლავი",
-    "cat": "თეატრი",
-    "venue": "თოჯინების თეატრი",
-    "date": "",
-    "dateLabel": "11 დეკემბრიდან - 27 დეკემბრამდე",
-    "url": "https://www.infobatumi.ge/events/kato-da-shobis-varskvlavi/"
-  },
-  {
     "title": "ახალი წელი ბათუმის ცირკში",
     "cat": "კონცერტი",
     "venue": "ბათუმის ცირკი",
     "date": "",
     "dateLabel": "19 დეკემბრიდან - 17 იანვრამდე",
     "url": "https://www.infobatumi.ge/events/new-year-cirkus-batumi/"
-  },
-  {
-    "title": "ვახშამი რენატ დავლეტგილდეევთან",
-    "cat": "კონცერტი",
-    "venue": "KULTURA",
-    "date": "2026-12-27",
-    "dateLabel": "27 დეკემბერი",
-    "url": "https://www.infobatumi.ge/events/vaxshami-renat-davletgildeevtan-kultura-shi/"
   },
   {
     "title": "Afterparty Le Méridien Batumi-ში",
@@ -246,6 +230,14 @@
     "date": "2026-01-02",
     "dateLabel": "2 იანვარი",
     "url": "https://www.infobatumi.ge/events/bedoba-le-meridien-batumshi/"
+  },
+  {
+    "title": "საშობაო სპექტაკლი „ვერტეპი“ / თეატრი ლა პუშკინი",
+    "cat": "თეატრი",
+    "venue": "ხელოვნების სივრცე Pushka",
+    "date": "2026-01-04",
+    "dateLabel": "4 იანვარი",
+    "url": "https://www.infobatumi.ge/events/sashobao-speqtakli-vertepi-teatri-la-pushkini/"
   },
   {
     "title": "თამარ გვერდწითელის სოლო კონცერტი ბენდთან ერთად",
