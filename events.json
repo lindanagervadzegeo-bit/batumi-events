@@ -1,13 +1,5 @@
 [
   {
-    "title": "ახალი წელი ბათუმის ცირკში",
-    "cat": "კონცერტი",
-    "venue": "ბათუმის ცირკი",
-    "date": "",
-    "dateLabel": "19 დეკემბრიდან - 17 იანვრამდე",
-    "url": "https://www.infobatumi.ge/events/new-year-cirkus-batumi/"
-  },
-  {
     "title": "Afterparty Le Méridien Batumi-ში",
     "cat": "კონცერტი",
     "venue": "ლე მერიდიენ ბათუმი",
@@ -152,6 +144,22 @@
     "url": "https://www.infobatumi.ge/events/shobis-gansakutrebuli-sagamo-retroshi/"
   },
   {
+    "title": "კატო და შობის ვარსკვლავი",
+    "cat": "თეატრი",
+    "venue": "თოჯინების თეატრი",
+    "date": "2026-01-09",
+    "dateLabel": "9 იანვარი",
+    "url": "https://www.infobatumi.ge/events/kato-da-shobis-varskvlavi/"
+  },
+  {
+    "title": "მერი პოპინსი ბრუნდება!",
+    "cat": "თეატრი",
+    "venue": "ბათუმის მარიონეტების თეატრი",
+    "date": "2026-01-09",
+    "dateLabel": "9 იანვარი",
+    "url": "https://www.infobatumi.ge/events/meri-popinsi-brundeba/"
+  },
+  {
     "title": "MARICA & OWENVIKI AT MARIO - by MM Event Club",
     "cat": "კლუბი",
     "venue": "Karaoke Club Mario",
@@ -166,6 +174,14 @@
     "date": "2026-01-10",
     "dateLabel": "10 იანვარი",
     "url": "https://www.infobatumi.ge/events/zero-people-zerozhdestvo-at-kultura/"
+  },
+  {
+    "title": "იავნანამ რა ჰქმნა?!",
+    "cat": "თეატრი",
+    "venue": "თოჯინების თეატრი",
+    "date": "2026-01-14",
+    "dateLabel": "14 იანვარი",
+    "url": "https://www.infobatumi.ge/events/iavnanam-ra-hqmna/"
   },
   {
     "title": "თოვლის დედოფალი",
@@ -246,6 +262,14 @@
     "date": "2026-08-09",
     "dateLabel": "9 აგვისტო",
     "url": "https://www.infobatumi.ge/events/valery-meladze-batumi-2027/"
+  },
+  {
+    "title": "ახალი წელი ბათუმის ცირკში",
+    "cat": "კონცერტი",
+    "venue": "ბათუმის ცირკი",
+    "date": "2026-12-19",
+    "dateLabel": "19 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/new-year-cirkus-batumi/"
   },
   {
     "title": "საახალწლო კარნავალი თეთრ სახლში",
