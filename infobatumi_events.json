@@ -1,1 +1,178 @@
-[]
+[
+  {
+    "title": "ახალი წელი ბათუმის ცირკში",
+    "cat": "კონცერტი",
+    "venue": "ბათუმის ცირკი",
+    "date": "2026-12-19",
+    "dateLabel": "19 დეკემბერი",
+    "url": "https://www.infobatumi.ge/events/new-year-cirkus-batumi/"
+  },
+  {
+    "title": "ახალი წელი „ბათუმის სახლში“",
+    "cat": "კონცერტი",
+    "venue": "ბათუმის სახლში",
+    "date": "",
+    "dateLabel": "31 დეკემბრიდან - 13 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/axali-weli-batumis-saxlshi/"
+  },
+  {
+    "title": "ახალი წელი Veranda Acropoli-ში",
+    "cat": "კონცერტი",
+    "venue": "Veranda Acropoli",
+    "date": "",
+    "dateLabel": "31 დეკემბრიდან - 2 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/axali-weli-veranda-acropoli-shi/"
+  },
+  {
+    "title": "ახალი წელი G17 Goderdzi Ski Lounge-ში",
+    "cat": "კონცერტი",
+    "venue": "G17 Goderdzi Ski Lounge",
+    "date": "",
+    "dateLabel": "31 დეკემბრიდან - 7 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/axali-weli-g17-goderdzi-ski-lounge-shi-kurorti-goderdzi/"
+  },
+  {
+    "title": "ახალი წლის ღამე სენატში",
+    "cat": "კონცერტი",
+    "venue": "სენატი",
+    "date": "",
+    "dateLabel": "31 დეკემბრიდან - 1 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/axali-wlis-game-senate-shi/"
+  },
+  {
+    "title": "MAMAFLEX & SALIO | New Year's at ROOMS Batumi",
+    "cat": "კონცერტი",
+    "venue": "Rooms Hotel Batumi",
+    "date": "",
+    "dateLabel": "1 იანვრიდან - 2 იანვრამდე",
+    "url": "https://www.infobatumi.ge/events/mamaflex-salio-new-year-s-at-rooms-batumi/"
+  },
+  {
+    "title": "ბედობა ლე მერიდიენ ბათუმში",
+    "cat": "კონცერტი",
+    "venue": "Le Méridien",
+    "date": "2026-01-02",
+    "dateLabel": "2 იანვარი",
+    "url": "https://www.infobatumi.ge/events/bedoba-le-meridien-batumshi/"
+  },
+  {
+    "title": "საშობაო სპექტაკლი „ვერტეპი“ / თეატრი ლა პუშკინი",
+    "cat": "თეატრი",
+    "venue": "ხელოვნების სივრცე Pushka",
+    "date": "2026-01-04",
+    "dateLabel": "4 იანვარი",
+    "url": "https://www.infobatumi.ge/events/sashobao-speqtakli-vertepi-teatri-la-pushkini/"
+  },
+  {
+    "title": "თამარ გვერდწითელის სოლო კონცერტი ბენდთან ერთად",
+    "cat": "კონცერტი",
+    "venue": "ბათუმის სახელმწიფო მუსიკალური ცენტრი",
+    "date": "2026-01-06",
+    "dateLabel": "6 იანვარი",
+    "url": "https://www.infobatumi.ge/events/tamar-gverdwitelis-solo-koncerti-bendtan-ertad/"
+  },
+  {
+    "title": "შობის განსაკუთრებული საღამო რეტროში!",
+    "cat": "კონცერტი",
+    "venue": "რეტრო ჩაის სახლი",
+    "date": "2026-01-07",
+    "dateLabel": "7 იანვარი",
+    "url": "https://www.infobatumi.ge/events/shobis-gansakutrebuli-sagamo-retroshi/"
+  },
+  {
+    "title": "კატო და შობის ვარსკვლავი",
+    "cat": "თეატრი",
+    "venue": "თოჯინების თეატრი",
+    "date": "2026-01-09",
+    "dateLabel": "9 იანვარი",
+    "url": "https://www.infobatumi.ge/events/kato-da-shobis-varskvlavi/"
+  },
+  {
+    "title": "მერი პოპინსი ბრუნდება!",
+    "cat": "თეატრი",
+    "venue": "ბათუმის მარიონეტების თეატრი",
+    "date": "2026-01-09",
+    "dateLabel": "9 იანვარი",
+    "url": "https://www.infobatumi.ge/events/meri-popinsi-brundeba/"
+  },
+  {
+    "title": "MARICA & OWENVIKI AT MARIO - by MM Event Club",
+    "cat": "კლუბი",
+    "venue": "Karaoke Club Mario",
+    "date": "2026-01-09",
+    "dateLabel": "9 იანვარი",
+    "url": "https://www.infobatumi.ge/events/marica-owenviki-at-mario-by-mm-event-club/"
+  },
+  {
+    "title": "Zero People - “Zerozhdestvo”",
+    "cat": "კონცერტი",
+    "venue": "KULTURA",
+    "date": "2026-01-10",
+    "dateLabel": "10 იანვარი",
+    "url": "https://www.infobatumi.ge/events/zero-people-zerozhdestvo-at-kultura/"
+  },
+  {
+    "title": "იავნანამ რა ჰქმნა?!",
+    "cat": "თეატრი",
+    "venue": "თოჯინების თეატრი",
+    "date": "2026-01-14",
+    "dateLabel": "14 იანვარი",
+    "url": "https://www.infobatumi.ge/events/iavnanam-ra-hqmna/"
+  },
+  {
+    "title": "თოვლის დედოფალი",
+    "cat": "თეატრი",
+    "venue": "დრამატული თეატრი",
+    "date": "2026-01-16",
+    "dateLabel": "16 იანვარი",
+    "url": "https://www.infobatumi.ge/events/tovlis-dedofali-2027/"
+  },
+  {
+    "title": "მაკნატუნა",
+    "cat": "თეატრი",
+    "venue": "თოჯინების თეატრი",
+    "date": "2026-01-17",
+    "dateLabel": "17 იანვარი",
+    "url": "https://www.infobatumi.ge/events/maknatuna/"
+  },
+  {
+    "title": "სახლი ღრუბლებში",
+    "cat": "კონცერტი",
+    "venue": "მცირე სცენა",
+    "date": "2026-01-22",
+    "dateLabel": "22 იანვარი",
+    "url": "https://www.infobatumi.ge/events/sakhli-grublebshi/"
+  },
+  {
+    "title": "დედოფალი მარგო 18+",
+    "cat": "თეატრი",
+    "venue": "დრამატული თეატრი",
+    "date": "2026-01-30",
+    "dateLabel": "30 იანვარი",
+    "url": "https://www.infobatumi.ge/events/dedofali-margo-18/"
+  },
+  {
+    "title": "ნატო გელაშვილი და ჭოხოები",
+    "cat": "კონცერტი",
+    "venue": "მუსიკალური ცენტრი",
+    "date": "2026-02-07",
+    "dateLabel": "7 თებერვალი",
+    "url": "https://www.infobatumi.ge/events/nato-gelashvili-da-choxoebi/"
+  },
+  {
+    "title": "SERGII DETKOV",
+    "cat": "კონცერტი",
+    "venue": "Shelter Bar",
+    "date": "2026-02-21",
+    "dateLabel": "21 თებერვალი",
+    "url": "https://www.infobatumi.ge/events/sergii-detkov-in-batumi/"
+  },
+  {
+    "title": "ვალერი მელაძის კონცერტი 2027",
+    "cat": "კონცერტი",
+    "venue": "ჩოგბურთის კორტები",
+    "date": "2026-08-09",
+    "dateLabel": "9 აგვისტო",
+    "url": "https://www.infobatumi.ge/events/valery-meladze-batumi-2027/"
+  }
+]
